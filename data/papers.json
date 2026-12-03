@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-02T16:31:31.834Z",
+  "updatedAt": "2026-12-03T20:48:31.351Z",
   "query": "\"high-density microelectrode array\"[tiab] OR \"high density microelectrode array\"[tiab] OR \"HD-MEA\"[tiab] OR \"HD-MEAs\"[tiab] OR \"CMOS microelectrode array\"[tiab] OR \"CMOS-based microelectrode array\"[tiab] OR \"MaxWell Biosystems\"[tiab] OR \"MaxOne\"[tiab] OR \"MaxTwo\"[tiab] OR \"3Brain\"[tiab] OR \"BioCAM\"[tiab] OR \"HyperCAM\"[tiab]",
-  "count": 149,
+  "count": 150,
   "papers": [
+    {
+      "pmid": "43122321",
+      "title": "Functional Cell-Type Identification in Neuronal Networks Using High-Density Microelectrode Arrays",
+      "authors": "Hornauer P, Dodi LD, Lin HC 他",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "pubdate": "2026/12/02",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43122321/"
+    },
     {
       "pmid": "43038047",
       "title": "Two-dimensional adhesion noise spectroscopy: a CMOS-based, non-invasive modality for real-time cell and tissue monitoring",
