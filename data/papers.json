@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T06:56:34.425Z",
+  "updatedAt": "2026-12-09T05:15:10.714Z",
   "query": "\"high-density microelectrode array\"[tiab] OR \"high density microelectrode array\"[tiab] OR \"HD-MEA\"[tiab] OR \"HD-MEAs\"[tiab] OR \"CMOS microelectrode array\"[tiab] OR \"CMOS-based microelectrode array\"[tiab] OR \"MaxWell Biosystems\"[tiab] OR \"MaxOne\"[tiab] OR \"MaxTwo\"[tiab] OR \"3Brain\"[tiab] OR \"BioCAM\"[tiab] OR \"HyperCAM\"[tiab]",
-  "count": 151,
+  "count": 152,
   "papers": [
     {
       "pmid": "43122321",
@@ -18,6 +18,14 @@
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "pubdate": "2026/12/01",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43136752/"
+    },
+    {
+      "pmid": "43151387",
+      "title": "Analysis of cerebellum's neuronal activity using multi-electrode arrays and network measures for classification",
+      "authors": "Spiliotis K, Gallos I, Wallner H 他",
+      "journal": "Frontiers in network physiology",
+      "pubdate": "2026/11/23",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43151387/"
     },
     {
       "pmid": "43038047",
