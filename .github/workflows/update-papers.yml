@@ -44,9 +44,13 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
+      # update-data が push した最新コミットを公開するため、
+      # ワークフロー起動時のコミットではなくブランチの先頭を取り出す
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/configure-pages@v5
 
@@ -54,5 +58,16 @@ jobs:
         with:
           path: '.'
 
+      # GitHub側の一時エラー（"Deployment failed, try again later." や
+      # "No artifacts named github-pages were found"）に備え、失敗時は1回だけ再試行する
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
