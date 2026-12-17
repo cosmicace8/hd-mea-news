@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T09:23:34.974Z",
+  "updatedAt": "2026-12-17T01:39:48.242Z",
   "query": "\"high-density microelectrode array\"[tiab] OR \"high density microelectrode array\"[tiab] OR \"HD-MEA\"[tiab] OR \"HD-MEAs\"[tiab] OR \"CMOS microelectrode array\"[tiab] OR \"CMOS-based microelectrode array\"[tiab] OR \"MaxWell Biosystems\"[tiab] OR \"MaxOne\"[tiab] OR \"MaxTwo\"[tiab] OR \"3Brain\"[tiab] OR \"BioCAM\"[tiab] OR \"HyperCAM\"[tiab]",
-  "count": 152,
+  "count": 151,
   "papers": [
     {
       "pmid": "43038047",
@@ -18,14 +18,6 @@
       "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
       "pubdate": "2026/12/02",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43122321/"
-    },
-    {
-      "pmid": "43136752",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis",
-      "authors": "You Y, Nguyen SN, Mann SD Jr 他",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "pubdate": "2026/12/01",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43136752/"
     },
     {
       "pmid": "43151387",
